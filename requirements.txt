@@ -7,5 +7,4 @@ datasets
 jinja2
 bitsandbytes
 Pillow
-realesrgan
-basicsr
+spandrel
