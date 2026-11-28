@@ -1,0 +1,11 @@
+accelerate
+transformers
+peft
+safetensors
+deep-translator
+datasets
+jinja2
+bitsandbytes
+Pillow
+realesrgan
+basicsr
