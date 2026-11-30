@@ -8,3 +8,5 @@ jinja2
 bitsandbytes
 Pillow
 spandrel
+fastapi
+uvicorn
